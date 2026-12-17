@@ -17,6 +17,7 @@ Each project lives in its own directory or dedicated repository, with its own RE
 | [push_swap](push_swap) | Sorts integers across two stacks using a restricted instruction set, with an indexed radix sort for large inputs. | C |
 | [A-Maze-ing](https://github.com/Diogo-Serra/A-Maze-ing) | Generates fully connected, solvable mazes with depth-first search, seeded reproducibility, and file-based configuration. | Python |
 | [Fly-in](https://github.com/Diogo-Serra/Fly-in) | Routes a drone fleet through a constrained zone network using pathfinding and turn-based scheduling. | Python |
+| [Pac-Man](https://github.com/pedropinhao/Pac-Man) | Classic arcade Pac-Man recreation with maze navigation, ghost AI, pellet collection, and score tracking. | Python |
 
 ## Systems Programming
 
